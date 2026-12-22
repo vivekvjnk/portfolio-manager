@@ -85,8 +85,16 @@ To maximize the agent's effectiveness as a portfolio manager, the agent operates
 
 ---
 
-## 6. Current Portfolio Baseline (As of April 2026)
-- **Portfolio Value**: ~₹10.53 Lakhs
-- **Key Holdings**: ADANIPOWER, BEL, COCHINSHIP, ICICIBANK, NTPC, TATAPOWER, TRENT, etc.
-- **Concentration Risk**: Heavy concentration in Power sector (~53.5%) and PSUs (~59.3%).
-- **Strategic Rebalancing Goal**: Gradually reduce Power & PSU concentration toward the $\le 30\%$ cap by liquidating underperformers on rallies and reallocating into Financials, Consumer, and Quality Growth leaders.
+## 6. Current Portfolio Baseline & Recovery Roadmap (As of December 2026)
+- **Account:** MCM869 (Mary Biju) on Zerodha Kite
+- **Active Valuation:** ~₹3.50 Lakhs (19 Delivery Holdings + Fresh Quality Positions)
+- **Current Drawdown State:** ~₹68k Unrealized Loss + ~₹21k Realized Loss (~₹89k Recovery Target)
+- **Key Holdings:**
+  - *Quality Compounding Anchors:* ICICIBANK, TRENT, SUNPHARMA, M&M, NIFTYBEES, BEL
+  - *Legacy Cyclical Overhang:* MAZDOCK, RVNL, TATASTEEL, PFC, RECLTD, JIOFIN
+  - *Clutter / Liquidation Queue:* MAHACOAL, KITEX
+- **3-Pillar Recovery Strategy (6–12 Month Horizon):**
+  1. **Defensive Compounding Engine:** Deploy dry powder exclusively into high-ROE, resilient leaders (Pharma, Auto, Private Banks, Core Index) on major technical pullbacks.
+  2. **Systematic Relief Tranche Exits:** Do not panic-sell legacy PSUs/cyclicals at cyclical bottoms. Incrementally trim 25%–50% tranches during pre-budget/quarterly relief rallies (e.g., RVNL @ ₹215–₹240, MAZDOCK @ ₹2,100–₹2,350) to reclaim ~₹50k+ in trapped capital and reduce drawdown.
+  3. **Automated Risk Safeguards:** Maintain trailing stop-loss GTT floors on all profitable compounders (`ICICIBANK` @ ₹1,560, `TRENT` @ ₹3,020) and automated limit exits on clutter holdings (`MAHACOAL` @ ₹137.20, `KITEX` @ ₹184.00).
+

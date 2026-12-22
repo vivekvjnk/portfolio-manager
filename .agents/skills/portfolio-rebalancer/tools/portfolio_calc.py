@@ -9,28 +9,43 @@ import sys
 import json
 import argparse
 
+if sys.stdout and hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+if sys.stderr and hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(encoding="utf-8")
+
 # Default sector map for known portfolio holdings
 SECTOR_MAP = {
     "ADANIPOWER": {"sector": "Power", "is_psu": False},
     "BEL": {"sector": "Defence", "is_psu": True},
     "BEML": {"sector": "Defence/Capital Goods", "is_psu": True},
     "BHEL": {"sector": "Power/Capital Goods", "is_psu": True},
+    "CENTRALBK": {"sector": "Financials", "is_psu": True},
     "COCHINSHIP": {"sector": "Defence/Shipbuilding", "is_psu": True},
     "ETERNAL": {"sector": "Consumer", "is_psu": False},
     "HAL": {"sector": "Defence/Aerospace", "is_psu": True},
+    "HDFCLIFE": {"sector": "Financials", "is_psu": False},
     "ICICIBANK": {"sector": "Financials", "is_psu": False},
     "IOC": {"sector": "Oil & Gas", "is_psu": True},
+    "JIOFIN": {"sector": "Financials", "is_psu": False},
     "JSWENERGY": {"sector": "Power", "is_psu": False},
+    "KFINTECH": {"sector": "Financials", "is_psu": False},
+    "KITEX": {"sector": "Consumer", "is_psu": False},
     "MAZDOCK": {"sector": "Defence/Shipbuilding", "is_psu": True},
     "NAZARA": {"sector": "Gaming/Tech", "is_psu": False},
+    "NIFTYBEES": {"sector": "ETF/Index", "is_psu": False},
     "NTPC": {"sector": "Power", "is_psu": True},
     "NTPCGREEN": {"sector": "Power/Renewables", "is_psu": True},
+    "PFC": {"sector": "Financials/NBFC", "is_psu": True},
     "POWERGRID": {"sector": "Power", "is_psu": True},
+    "RECLTD": {"sector": "Financials/NBFC", "is_psu": True},
     "RPOWER": {"sector": "Power", "is_psu": False},
     "RVNL": {"sector": "Railway/Infra", "is_psu": True},
     "SBIN": {"sector": "Financials", "is_psu": True},
+    "SHARIABEES": {"sector": "ETF/Index", "is_psu": False},
     "SUZLON": {"sector": "Power/Renewables", "is_psu": False},
     "TATAPOWER": {"sector": "Power", "is_psu": False},
+    "TATASTEEL": {"sector": "Metals", "is_psu": False},
     "TORNTPOWER": {"sector": "Power", "is_psu": False},
     "TRENT": {"sector": "Retail", "is_psu": False},
 }
