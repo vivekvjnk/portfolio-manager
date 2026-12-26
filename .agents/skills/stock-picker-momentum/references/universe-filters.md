@@ -4,7 +4,7 @@
 To protect retail capital from illiquid traps and manipulation:
 
 - **Approved Universe**: Cash segment stocks belonging to **NIFTY 50** or **NIFTY 100** indices only.
-- **Minimum Share Price**: Price > **₹100**.
+- **Minimum Share Price**: Price > **₹100** *(Rule can be waived for established **NIFTY 100 large-caps** with Market Cap > ₹20,000 Cr and 20-day Avg Volume > 1,000,000 shares, e.g. BEL, ZOMATO, IOC)*.
 - **Minimum Average Volume**: 20-day Average Daily Volume > **1,000,000 shares**.
 - **Segment Filter**: Cash segment only (No illiquid derivatives or penny stocks).
 

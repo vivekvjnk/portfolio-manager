@@ -29,7 +29,7 @@ Do **NOT** use this skill for executing brokerage orders (use `zerodha-kite-exec
 ### Step 1 — Apply Universe & Liquidity Filters
 Verify target stock meets all liquidity criteria per [references/universe-filters.md](references/universe-filters.md):
 - [ ] Part of NIFTY 50 or NIFTY 100 index (Cash segment).
-- [ ] Stock price > ₹100.
+- [ ] Stock price > ₹100 (Waived for established NIFTY 100 large-caps with Market Cap > ₹20,000 Cr & Volume > 1M).
 - [ ] 20-day Average Daily Volume > 1,000,000 shares.
 
 ### Step 2 — Forensic Negative Screening & Narrative Vetting (Gate 1 & Gate 2)
